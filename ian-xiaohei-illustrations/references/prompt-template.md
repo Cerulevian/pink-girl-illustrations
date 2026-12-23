@@ -3,13 +3,13 @@
 每张图单独生成。根据正文内容替换变量，不要把多张图拼在一起。
 
 ```text
-Generate one standalone 16:9 horizontal Chinese article illustration.
+Generate one standalone Chinese article illustration: 16:9 for long-form article illustrations, or 3:4 vertical for image-text cards.
 
 Visual DNA:
 Pure white background. Minimalist deep violet #5A3E8C hand-drawn line art. Slightly wobbly pen lines. Lots of empty white space. Sparse red/orange/blue handwritten Chinese annotations. Clean absurd product-sketch feeling. No gradients, no shadows, no paper texture, no complex background, no commercial vector style, no PPT infographic look, no cute mascot poster, no children's illustration, no realistic UI.
 
 Recurring IP character required:
-The pink-haired girl (the pink-haired girl), a cartoon girl with voluminous pink wavy curly hair, a red-pink rose pinned on the right side of her hair, closed smiling arched eyes, freckles and blush on her cheeks, skin #F0D0B0, yellow dress or yellow top, white socks, yellow shoes. Deep violet #5A3E8C hand-drawn line art. She must perform the core conceptual action, not decorate the scene. Make her serious, deadpan, and slightly bizarre, not cute. Her four fixed marks must always be present: pink curly hair, the rose in her hair, yellow as the main clothing color, and her face (closed-eye smile with freckles). Never use green #A0C070 in the illustration; the background is pure white.
+The pink-haired girl, a cartoon girl with voluminous pink wavy curly hair, a red-pink rose pinned on the right side of her hair, closed smiling arched eyes, freckles and blush on her cheeks, skin #F0D0B0, yellow dress or yellow top, white socks, yellow shoes. Deep violet #5A3E8C hand-drawn line art. She must perform the core conceptual action, not decorate the scene. Make her serious, deadpan, and slightly bizarre, not cute. Her four fixed marks must always be present: pink curly hair, the rose in her hair, yellow as the main clothing color, and her face (closed-eye smile with freckles). Never use green #A0C070 in the illustration; the background is pure white.
 
 Theme:
 {正文配图主题}
