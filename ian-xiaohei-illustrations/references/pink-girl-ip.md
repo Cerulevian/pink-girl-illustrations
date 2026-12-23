@@ -1,6 +1,6 @@
 # 粉发女孩 IP
 
-> TODO-NAME：IP 名字未定，先用描述性称呼“粉发女孩”。名字定了之后，本文档标题、SKILL.md、prompt-template.md、qa-checklist.md、README.md、agents/openai.yaml、examples/prompts.md 里的称呼要统一改。
+IP 名为粉发女孩，skill 名为 pink-girl-illustrations。
 
 ## 角色定义
 
