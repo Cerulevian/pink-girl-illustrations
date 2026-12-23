@@ -1,4 +1,4 @@
-# Ian Xiaohei Illustrations
+# Pink Girl Illustrations
 
 > 把中文文章里的判断、流程、状态和隐喻，变成一张张白底、手绘、怪诞但清爽的正文配图。
 >
@@ -8,7 +8,7 @@
 
 ## 这个仓库是什么？
 
-Ian Xiaohei Illustrations 是一个 Codex Skill，用来指导 AI Agent 为中文文章、帖子、博客、Notion 文档和方法论内容生成正文配图。
+Pink Girl Illustrations 是一个 Codex Skill，用来指导 AI Agent 为中文文章、帖子、博客、Notion 文档和方法论内容生成正文配图。
 
 它不是通用插画 prompt，也不是 PPT 信息图模板。它的核心目标是：先理解文章里的认知锚点，再把其中一个判断、流程、结构、状态或隐喻，变成一张有记忆点的 16:9 手绘解释图。
 
@@ -83,15 +83,15 @@ Ian Xiaohei Illustrations 是一个 Codex Skill，用来指导 AI Agent 为中�
 ## 安装
 
 ```bash
-git clone https://github.com/Cerulevian/ian-xiaohei-illustrations.git
-cd ian-xiaohei-illustrations
-cp -R ian-xiaohei-illustrations ~/.codex/skills/
+git clone https://github.com/Cerulevian/pink-girl-illustrations.git
+cd pink-girl-illustrations
+cp -R pink-girl-illustrations ~/.codex/skills/
 ```
 
 然后在 Codex 中输入：
 
 ```text
-Use $ian-xiaohei-illustrations 为这篇中文文章设计并生成 5 张粉发女孩怪诞正文配图。
+Use $pink-girl-illustrations 为这篇中文文章设计并生成 5 张粉发女孩怪诞正文配图。
 ```
 
 ---
@@ -101,14 +101,14 @@ Use $ian-xiaohei-illustrations 为这篇中文文章设计并生成 5 张粉发�
 ### 1. 只做配图策略
 
 ```text
-Use $ian-xiaohei-illustrations 分析这篇文章，告诉我哪些段落需要配图。
+Use $pink-girl-illustrations 分析这篇文章，告诉我哪些段落需要配图。
 先给一份 shot list，每张图写清楚主题、核心意思、结构类型、粉发女孩在图里做什么、建议元素和中文标注。
 ```
 
 ### 2. 直接生成配图
 
 ```text
-Use $ian-xiaohei-illustrations 为这篇中文文章生成 5 张 16:9 横版正文配图。
+Use $pink-girl-illustrations 为这篇中文文章生成 5 张 16:9 横版正文配图。
 纯白底、深紫罗兰手绘线稿、少量红橙蓝中文批注、大量留白。
 粉发女孩必须承担核心动作，不要做成 PPT 信息图。
 ```
@@ -116,7 +116,7 @@ Use $ian-xiaohei-illustrations 为这篇中文文章生成 5 张 16:9 横版正�
 ### 3. 改一张图
 
 ```text
-Use $ian-xiaohei-illustrations 把第 2 张图改一下：去掉左上角标题，换一个更怪的隐喻。
+Use $pink-girl-illustrations 把第 2 张图改一下：去掉左上角标题，换一个更怪的隐喻。
 ```
 
 ---
@@ -137,7 +137,7 @@ Use $ian-xiaohei-illustrations 把第 2 张图改一下：去掉左上角标题�
 ## 目录结构
 
 ```text
-ian-xiaohei-illustrations/
+pink-girl-illustrations/
 ├── LICENSE
 ├── NOTICE.md
 ├── README.md
@@ -163,7 +163,7 @@ ian-xiaohei-illustrations/
         ├── prompt-template.md
         ├── qa-checklist.md
         ├── style-dna.md
-        └── xiaohei-ip.md
+        └── pink-girl-ip.md
 ```
 
 ---
