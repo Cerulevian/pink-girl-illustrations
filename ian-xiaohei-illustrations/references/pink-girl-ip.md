@@ -15,7 +15,7 @@ IP 名为粉发女孩，skill 名为 pink-girl-illustrations。
 - 闭眼弯眉微笑，脸颊有雀斑和腮红。
 - 肤色 #F0D0B0。
 - 黄色上衣或黄裙，白袜，黄鞋。
-- 黑色粗线条扁平插画风，线条色改为深紫罗兰 #5A3E8C（见 references/style-dna.md）。
+- 黑色粗线条扁平插画风，线条色改为玫瑰深粉红 #DD6A67（见 references/style-dna.md）。
 
 形象 reference：`assets/ip-reference/粉发女孩-全身.png`（全身站立，动作/姿态用）和 `assets/ip-reference/粉发女孩-半身.jpg`（半身，脸部/发型用）。
 
@@ -44,9 +44,9 @@ IP 名为粉发女孩，skill 名为 pink-girl-illustrations。
 - 搬运素材。
 - 拉线汇聚信息源。
 - 卡在断点里。
-- 在机器里操作“判断”杆。
+- 在机器里操作"判断"杆。
 - 变成筛选漏斗。
-- 切开“素材鱼”。
+- 切开"素材鱼"。
 - 盖章承接话术。
 - 牵着承接路径。
 - 举警告牌看坑。
